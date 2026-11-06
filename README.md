@@ -1,5 +1,8 @@
 # OpenWrt-Firmware
 
+## information
+Password: password
+
 ## Thanks
 #### OpenWrt
 https://openwrt.org/
